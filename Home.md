@@ -1,7 +1,7 @@
 # Informe Técnico: SensorTrack
 **Aplicación móvil con Flutter, Sensores Físicos y Supabase**  
-**Asignatura:** Desarrollo de Plataformas Móviles  
-**Dispositivo de pruebas:** Xiaomi Redmi Note 11s (`2201117SG`)  
+**Asignatura:** Plataformas Móviles
+**Dispositivo de pruebas:** Xiaomi Redmi Note 11s
 
 ---
 
